@@ -1,0 +1,90 @@
+body {
+    font-family: "Poppins", sans-serif;
+    width: 100%;
+    min-height: 100vh;
+    background-color: #F4F7FB;
+    margin: 0;
+}
+
+.login-container {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-inner-container {
+    background-color: #FFFFFF;
+    width: 400px;
+    padding: 30px 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.login-inner-container h2 {
+    text-align: center;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #111827;
+}
+
+.login-inner-container p {
+    text-align: center;
+    font-size: 14px;
+    color: #6B7280;
+    margin-bottom: 25px;
+}
+
+.login-form {
+    padding: 0 10px;
+}
+
+.login-form div {
+    margin-bottom: 15px;
+}
+
+.login-form label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #374151;
+}
+
+.login-form input {
+    width: 100%;
+    margin-top: 6px;
+    border: 1px solid #D1D5DB;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.login-form input:focus {
+    border-color: #2563EB;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.form-button {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.form-button button {
+    width: 100%;
+    padding: 10px;
+    font-size: 15px;
+    background-color: #2563EB;
+    border: none;
+    color: #FFFFFF;
+    font-weight: 500;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: background-color 0.2s ease;
+}
+
+.form-button button:hover {
+    background-color: #1E40AF;
+}

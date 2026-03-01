@@ -1,0 +1,115 @@
+.report-container {
+    margin-left: 160px;
+    margin-top: 70px;
+    padding: 20px;
+}
+
+.inner-container__first {
+    width: 100%;
+    margin: 0 20px;
+
+    .headText {
+        padding: 0;
+        margin: 0;
+    }
+}
+
+#currentTime {
+    font-size: 12px;
+    font-weight: bold;
+    color: #116329;
+}
+
+.priceReport {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10px;
+}
+
+.total-sales {
+    background-color: #116329;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-right: 50px;
+}
+
+.report-generate-container {
+    background-color: #fff;
+    width: 80%;
+    margin: 40px auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+}
+
+.label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.input-group {
+    margin-top: 10px;
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+
+    div {
+        width: 300px;
+    }
+
+    label {
+        font-size: 15px;
+    }
+
+    .input {
+        width: 100%;
+        margin-top: 10px;
+        padding: 5px;
+        cursor: pointer;
+    }
+}
+
+.btn-box {
+    width: 90%;
+    margin-top: 20px;
+    text-align: right;
+
+    button {
+        padding: 8px 10px;
+        background-color: #1a73e8;
+        border: 1px solid #1a73e8;
+        cursor: pointer;
+        color: #fff;
+        font-weight: bold;
+        border-radius: 5px;
+    }
+}
+
+.table-container {
+    width: 90%;
+    margin: auto;
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+
+        thead {
+            background-color: #000;
+            th {
+                color: #fff;
+                font-size: 12px;
+                padding: 8px 10px;
+                text-align: left;
+            }
+        }
+
+        td {
+            padding: 8px 10px;
+            text-align: left;
+            font-size: 12px;
+            border-bottom: 1px solid #000;
+        }
+    }
+}

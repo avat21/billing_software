@@ -1,0 +1,77 @@
+body {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f7f9fb;
+    overflow-x: hidden;
+}
+
+.navbar {
+    height: 60px;
+    width: 100%;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e6e6e6;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.navbar .shop-name {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1a1d20;
+    margin: 0;
+}
+
+.sidenav {
+    position: fixed;
+    top: 60px;
+    left: 0;
+    width: 150px;
+    height: calc(100vh - 60px);
+    background-color: #ffffff;
+    padding: 20px 10px;
+    border-right: 1px solid #ebeff3;
+}
+
+.sidenav a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px;
+    margin: 6px 0;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #3b4453;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.sidenav a i {
+    font-size: 18px;
+}
+
+.sidenav a p {
+    margin: 0;
+    font-size: 12px;
+}
+
+.sidenav a:hover {
+    background-color: #f1f5ff;
+    color: #1a73e8;
+}
+
+.sidenav a.active {
+    background-color: #e8f0fe;
+    color: #1a73e8;
+}
+
+.inner-container {
+    margin-left: 160px;
+    margin-top: 70px;
+    padding: 20px;
+}

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Shop Name - Home Page</title>
+
+    <link rel="stylesheet" href="static/css/navbar.css">
+    <link rel="stylesheet" href="static/css/home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+    <div class="navbar">
+        <h2 class="shop-name">Shop Name</h2>
+    </div>
+
+    <div class="sidenav">
+        <a href="home.html" class="active">
+            <i class="fas fa-house"></i>
+            <p>Home</p>
+        </a>
+
+        <a href="inventory.html">
+            <i class="fas fa-warehouse"></i>
+            <p>Inventory</p>
+        </a>
+
+        <a href="report.html">
+            <i class="fas fa-chart-line"></i>
+            <p>Report</p>
+        </a>
+
+        <a href="#" class="logout">
+            <i class="fas fa-power-off"></i>
+            <p>Logout</p>
+        </a>
+    </div>
+
+    <div class="inner-container">
+        <div class="card">
+            <h3>Create Invoice</h3>
+
+            <div class="form-grid">
+                <div>
+                    <label>Invoice ID</label>
+                    <input type="text" id="invoice_id" readonly>
+                </div>
+                <div>
+                    <label>Invoice Date</label>
+                    <input type="date" id="invoice_date" readonly>
+                </div>
+                <div class="autocomplete">
+                    <label>Customer PhoneNumber</label>
+                    <input type="text" placeholder="Enter Customer Mobile Number" id="customer_phonenumber">
+                    <ul id="customer_dropdown" class="dropdown-list customer-suggestions"></ul>
+                    <i id="customer_phonenumber_err" class="input-err"></i>
+                </div>
+
+                <div>
+                    <label>Customer Name</label>
+                    <input type="text" placeholder="Enter Customer Name" id="customer_name">
+                </div>
+
+                <div class="autocomplete">
+                    <label>Product Details</label>
+                    <input type="text" class="input" id="product" placeholder="Search Products ...">
+                    <ul id="product-dropdown" class="dropdown-list product-suggestions"></ul>
+                    <i id="product_err" class="input-err"></i>
+                </div>
+
+                <div>
+                    <label>Quantity</label>
+                    <input type="number" id="qty_value" class="qty-input" value="1">
+                </div>
+            </div>
+
+            <div class="form-actions">
+                <button class="primary-btn" id="save_invoice">Save Invoice</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Recent Invoice</h3>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Invoice ID</th>
+                        <th>Customer</th>
+                        <th>Date</th>
+                        <th>Product Details</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <script src="static/js/home.js"></script>
+</body>
+</html>

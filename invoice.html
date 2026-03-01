@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SRI ARUMUGASAMY HARDWARES & PAINTS - Invoice</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            padding: 20px;
+            color: #333;
+        }
+        
+        .invoice-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 25px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Header Styles */
+        .invoice-header {
+            border-bottom: 2px solid #000;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+        
+        .company-name {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+        
+        .company-address {
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+        
+        .contact-info {
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+        
+        .gstin {
+            font-size: 14px;
+            font-weight: bold;
+        }
+        
+        /* Invoice Title */
+        .invoice-title {
+            text-align: center;
+            font-size: 28px;
+            font-weight: bold;
+            margin: 20px 0;
+            text-decoration: underline;
+        }
+        
+        /* Customer Info & Invoice Details */
+        .info-section {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+        }
+        
+        .customer-info, .invoice-info {
+            width: 48%;
+        }
+        
+        .info-label {
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        
+        .info-value {
+            margin-bottom: 10px;
+            padding-left: 20px;
+        }
+        
+        /* Table Styles */
+        .invoice-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+        
+        .invoice-table th {
+            background-color: #f2f2f2;
+            border: 1px solid #ddd;
+            padding: 10px 5px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 14px;
+        }
+        
+        .invoice-table td {
+            border: 1px solid #ddd;
+            padding: 10px 5px;
+            text-align: center;
+            font-size: 14px;
+        }
+        
+        .product-name {
+            text-align: left;
+        }
+        
+        /* Bank Details */
+        .bank-details {
+            margin-bottom: 20px;
+            padding: 10px;
+            background-color: #f9f9f9;
+            border: 1px solid #ddd;
+        }
+        
+        .bank-details-title {
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        
+        /* Summary Section */
+        .summary-section {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+        }
+        
+        .total-amount, .grand-total {
+            width: 48%;
+            padding: 15px;
+            border: 1px solid #ddd;
+        }
+        
+        .total-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+        
+        .grand-total-row {
+            display: flex;
+            justify-content: space-between;
+            font-size: 18px;
+            font-weight: bold;
+            border-top: 2px solid #333;
+            padding-top: 10px;
+        }
+        
+        /* Tax Breakdown */
+        .tax-breakdown {
+            width: 100%;
+            margin-top: 20px;
+            border-collapse: collapse;
+        }
+        
+        .tax-breakdown th, .tax-breakdown td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: center;
+        }
+        
+        .tax-breakdown th {
+            background-color: #f2f2f2;
+            font-weight: bold;
+        }
+        
+        /* Footer */
+        .invoice-footer {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+        }
+        
+        .company-stamp {
+            text-align: center;
+        }
+        
+        .authorized-signatory {
+            text-align: center;
+        }
+        
+        .signatory-line {
+            margin-top: 60px;
+            width: 200px;
+            border-top: 1px solid #333;
+            padding-top: 5px;
+        }
+        
+        /* Responsive adjustments */
+        @media print {
+            body {
+                background-color: white;
+                padding: 0;
+            }
+            
+            .invoice-container {
+                box-shadow: none;
+                padding: 10px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .info-section, .summary-section {
+                flex-direction: column;
+            }
+            
+            .customer-info, .invoice-info, .total-amount, .grand-total {
+                width: 100%;
+                margin-bottom: 15px;
+            }
+            
+            .invoice-table {
+                font-size: 12px;
+            }
+            
+            .invoice-table th, .invoice-table td {
+                padding: 5px 2px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="invoice-container">
+        <!-- Header with company info -->
+        <div class="invoice-header">
+            <div class="company-name">SRI ARUMUGASAMY HARDWARES & PAINTS</div>
+            <div class="company-address">60, NORTH RAJA STREET</div>
+            <div class="company-address">SIVACANGAI-630561-</div>
+            <div class="contact-info">Phone : 04575 241697, 9944996467</div>
+            <div class="gstin">GSTIN : 33AGUPM5686J1ZL</div>
+        </div>
+        
+        <!-- Invoice title -->
+        <div class="invoice-title">INVOICE</div>
+        
+        <!-- Customer and invoice info -->
+        <div class="info-section">
+            <div class="customer-info">
+                <div class="info-label">Name :</div>
+                <div class="info-value">M/s. THIRUPATHI STEELS</div>
+                <div class="info-label">Address :</div>
+                <div class="info-value"></div>
+            </div>
+            <div class="invoice-info">
+                <div class="info-label">Invoice No :</div>
+                <div class="info-value">2892</div>
+                <div class="info-label">Invoice Date :</div>
+                <div class="info-value">24-09-2023</div>
+                <div class="info-label">GST No :</div>
+                <div class="info-value">33AVVPM0574H129</div>
+            </div>
+        </div>
+        
+        <!-- Product table -->
+        <table class="invoice-table">
+            <thead>
+                <tr>
+                    <th>SNo</th>
+                    <th>Name of Product</th>
+                    <th>HS.No</th>
+                    <th>Qty</th>
+                    <th>Rate</th>
+                    <th>Disc</th>
+                    <th>GST%</th>
+                    <th>Amount</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td class="product-name">ULTRAITECH CEMENT PPC 50KC</td>
+                    <td>25232930</td>
+                    <td>100.00</td>
+                    <td>281.25</td>
+                    <td></td>
+                    <td>28.00</td>
+                    <td>36000.00</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <!-- Bank details -->
+        <div class="bank-details">
+            <div class="bank-details-title">Bank Details :-</div>
+            <div>Bank Name : Union Bank Of India</div>
+            <div>A/c No : 555601010050065</div>
+            <div>IFSC Code : UBIN0555568, Sivagangai Branch</div>
+        </div>
+        
+        <!-- Summary section -->
+        <div class="summary-section">
+            <div class="total-amount">
+                <div class="total-row">
+                    <span>Total</span>
+                    <span>100</span>
+                    <span>36000.00</span>
+                </div>
+            </div>
+            <div class="grand-total">
+                <div class="grand-total-row">
+                    <span>Grand Total</span>
+                    <span>36000.00</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Tax breakdown table -->
+        <table class="tax-breakdown">
+            <thead>
+                <tr>
+                    <th>Taxable Value</th>
+                    <th>Central Tax</th>
+                    <th>Rate%</th>
+                    <th>Amount</th>
+                    <th>Rate%</th>
+                    <th>State Tax</th>
+                    <th>Amount</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>28125</td>
+                    <td>14</td>
+                    <td>3937.50</td>
+                    <td>14</td>
+                    <td>3937.50</td>
+                    <td>3937.50</td>
+                </tr>
+                <tr>
+                    <td>28125.00</td>
+                    <td></td>
+                    <td>3937.50</td>
+                    <td></td>
+                    <td>3937.50</td>
+                    <td></td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <!-- Footer with stamp and signature -->
+        <div class="invoice-footer">
+            <div class="company-stamp">
+                For SRI ARUMUGASAMY HARDWARE
+            </div>
+            <div class="authorized-signatory">
+                Authorised Signatory
+                <div class="signatory-line"></div>
+            </div>
+        </div>
+    </div>
+    
+    <div style="text-align: center; margin-top: 20px; font-size: 14px; color: #666;">
+        <p>This is a replica of the provided invoice format. For actual business use, ensure all details are accurate.</p>
+    </div>
+</body>
+</html>

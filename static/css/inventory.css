@@ -1,0 +1,267 @@
+.inner-container__first {
+    width: 100%;
+}
+
+.card.users {
+    border-left: 6px solid #2563eb;
+}
+
+.card.products {
+    border-left: 6px solid #16a34a;
+}
+
+.card {
+    display: flex;
+    background-color: #fff;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    align-items: center;
+    width: 100%;
+    border-radius: 5px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    
+    i {
+        font-size: 50px;
+        padding-right: 20px;
+    }
+
+    div {
+        padding-left: 20px;
+
+        h3 {
+            font-weight: bold;
+            font-size: 15px;
+        }
+
+        p {
+            font-family: "Poppins";
+            font-size: 25px;
+        }
+    }
+}
+
+.menu-bar {
+    width: 100%;
+    border-radius: 5px;
+    ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        display: grid;
+        grid-template-columns: 50% 50%;
+
+        li {
+            color: #fff;
+            font-size: 20px;
+            font-family: "Poppins" sans-serif;
+            background-color: #000;
+            padding: 5px 20px;
+            cursor: pointer;
+        }
+
+        li.active {
+            background-color: red;
+        }
+    }
+}
+
+.form {
+    margin-top: 10px;
+    overflow-y: auto;
+    height: 300px;
+    /* scroll-behavior: smooth; */
+
+    .inner__form__one, .inner__form__two {
+        display: none;
+        padding: 0 10px;
+        
+        div {
+            margin-bottom: 14px;
+        }
+    }
+
+    .active {
+        display: block;
+    }
+
+    button {
+        padding: 10px 20px;
+        margin-top: 20px;
+        background-color: #71b56c;
+        border: 1px solid #71b56c;
+        color: #fff;
+        border-radius: 5px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    label {
+        display: block;
+        margin-bottom: 6px;
+        font-weight: 500;
+    }
+
+    input, select {
+        padding: 10px;
+        border-radius: 5px;
+        border: 1px solid #f87000;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .inner__form__two, .inner__form__one {
+        padding: 0 10px;
+    }
+
+    .flex-row {
+        display: flex;
+        gap: 20px;
+    }
+    
+    .flex-row > div {
+        flex: 1;
+    }
+    
+    .flex-row input,
+    .flex-row select,
+    .flex-row label {
+        width: 100%;
+    }
+}
+
+.inner-container__second {
+    padding: 10px;
+}
+
+.usertable {
+    border-bottom: 1px solid #000;
+    .usertable__inner {
+        height: 25vh;
+        overflow-y: auto;
+    }
+}
+
+.producttable {
+    border-bottom: 1px solid #000;
+    
+    .producttable__inner {
+        height: 32vh;
+        overflow-y: auto;
+    }
+}
+
+
+.table-wrapper {
+    width: 100%;
+    padding: 0 20px;
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+
+        thead {
+            background-color: #000;
+            th {
+                color: #fff;
+                font-size: 12px;
+                padding: 8px 10px;
+                text-align: left;
+            }
+        }
+
+        td {
+            padding: 8px 10px;
+            text-align: left;
+            font-size: 12px;
+            border-bottom: 1px solid #000;
+        }
+    }
+}
+
+.user-inner__first, .product-inner__first {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.searchBar {
+    position: relative;
+    input {
+        padding: 10px;
+        border: 1px solid #f87000;
+        border-radius: 5px;
+        width: 300px;
+    }
+    i {
+        position: absolute;
+        right: 0;
+        font-size: 20px;
+        top: 1px;
+        background-color: #f87000;
+        padding: 8px;
+        border-radius: 5px;
+        color: #fff;
+        cursor: pointer;
+    }
+}
+
+.edit-form {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px 0;
+    align-items: end;
+
+    input, select {
+        padding: 5px;
+        border: 1px solid #f87000;
+        border-radius: 5px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    button {
+        background: #71b56c;
+        color: white;
+        padding: 8px 15px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+}
+
+.passwordfield {
+    position: relative;
+    i {
+        position: absolute;
+        right: 10px;
+        font-size: 15px;
+        color: #a9a9a9;
+        bottom: 5px;
+        cursor: pointer;
+    }
+}
+
+.pagination-container {
+    width: 100%;
+    display: flex;
+    gap: 2px;
+    padding: 5px 10px;
+    justify-content: center;
+
+    button {
+        background-color: #000;
+        border: none;
+        cursor: pointer;
+        color: #fff;
+        border-radius: 4px;
+    }
+
+    .active-page {
+        background-color: #f87000;
+        font-weight: bold;
+    }
+}

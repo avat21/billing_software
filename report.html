@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shop Name - Home Page</title>
+    <link rel="stylesheet" href="static/css/navbar.css">
+    <link rel="stylesheet" href="static/css/report.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="navbar">
+            <h2 class="shop-name">Shop Name</h2>
+        </div>
+        <div class="sidenav">
+            <div>
+                <a href="home.html">
+                    <i class="fas fa-house"></i>
+                    <p>Home</p>
+                </a>
+                <a href="inventory.html">
+                    <i class="fas fa-warehouse"></i>
+                    <p>Inventory</p>
+                </a>
+                <a href="report.html" class="active">
+                    <i class="fas fa-chart-line"></i>
+                    <p>Report</p>
+                </a>
+                <a href="" class="logout">
+                    <i class="fas fa-power-off"></i>
+                    <p>Logout</p>
+                </a>
+            </div>
+        </div>
+
+        <div class="report-container">
+            <div class="inner-container__first">
+                <div class="priceReport">
+                    <div>
+                        <h3 class="headText">Billing Report</h3>
+                        <span id="currentTime"></span>
+                    </div>
+                    <div class="total-sales">
+                        <p>Today Sales: Rs <span id="todaysale">0.00</span></p>
+                    </div>
+                </div>
+                <div class="report-generate-container">
+                    <div class="dateRange">
+                        <div class="label">
+                            Select range to generate your report
+                        </div>
+                        <div class="input-group">
+                            <div>
+                                <label>From</label>
+                                <input type="date" class="input" id="startTime">
+                            </div>
+                            <div>
+                                <label>To</label>
+                                <input type="date" class="input" id="endTime">
+                            </div>                            
+                        </div>
+                        <div class="btn-box">
+                            <button type="button" id="generatereport">Generate Report</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Customer Name</th>
+                                <th>Phonenumber</th>
+                                <th>Products</th>
+                                <th>Actual Cost</th>
+                                <th>Total Cost</th>
+                                <th>Buy At</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td colspan="6">No Items Found</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="static/js/report.js"></script>
+</body>
+</html>

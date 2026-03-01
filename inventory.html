@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shop Name - Home Page</title>
+    <link rel="stylesheet" href="static/css/navbar.css">
+    <link rel="stylesheet" href="static/css/inventory.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="navbar">
+            <h2 class="shop-name">Shop Name</h2>
+        </div>
+        <div class="sidenav">
+            <div>
+                <a href="home.html">
+                    <i class="fas fa-house"></i>
+                    <p>Home</p>
+                </a>
+                <a href="inventory.html" class="active">
+                    <i class="fas fa-warehouse"></i>
+                    <p>Inventory</p>
+                </a>
+                <a href="report.html">
+                    <i class="fas fa-chart-line"></i>
+                    <p>Report</p>
+                </a>
+                <a href="" class="logout">
+                    <i class="fas fa-power-off"></i>
+                    <p>Logout</p>
+                </a>
+            </div>
+        </div>
+    
+        <section class="inner-container">
+            <div class="inner-container__first">
+                <div class="card users">
+                    <i class="fas fa-users"></i>
+                    <div>
+                        <p id="user_count">0</p>
+                        <h3>Total Users</h3>
+                    </div>
+                </div>
+                <div class="card products">
+                    <i class="fas fa-box-open"></i>
+                    <div>
+                        <p id="product_count">0</p>
+                        <h3>Total Products</h3>
+                    </div>
+                </div>
+
+                <div class="menu-bar">
+                    <ul>
+                        <li class="active formbar" id="user">Users</li>
+                        <li class="formbar" id="product">Products</li>
+                    </ul>
+                </div>
+
+                <div class="form">
+                    <div class="inner__form__one active userform">
+                        <div>
+                            <label>Username</label>
+                            <input type="text" name="username" class="input" placeholder="Aravinth">
+                        </div>
+                        <div>
+                            <label>Password</label>
+                            <input type="password" name="password" placeholder="Arav@12333">
+                        </div>
+                        <div>
+                            <label>Permission</label>
+                            <select id="role">
+                                <option>Select Role</option>
+                                <option value="admin">Admin</option>
+                                <option value="staff">Staff User</option>
+                            </select>
+                        </div>
+
+                        <button type="submit">Save</button>
+                    </div>
+                    <div class="inner__form__two productform">
+                        <div>
+                            <label>Product Name *</label>
+                            <input type="text" placeholder="TMT Steel 50MM" name="Product Name" id="product_name">
+                        </div>
+                        <div class="flex-row">
+                            <div>
+                                <label>Measurement *</label>
+                                <select id="measurement">
+                                    <option value="">Choose Measurement</option>
+                                    <option value="pcs">Pieces</option>
+                                    <option value="kg">Kilogram</option>
+                                    <option value="g">Gram</option>
+                                    <option value="m">Meter</option>
+                                    <option value="cm">Centimeter</option>
+                                    <option value="ft">Feet</option>
+                                    <option value="sqft">Square Feet</option>
+                                    <option value="bundle">Bundle</option>
+                                    <option value="roll">Roll</option>
+                                    <option value="bag">Bag</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label>Stock *</label>
+                                <input type="number" min="0" name="Stock" id="stock">
+                            </div>
+                        </div>
+                        <div>
+                            <label>HS No *</label>
+                            <input type="text" name="Unique ID" placeholder="A1" id="hs_no">
+                        </div>
+                        <div class="flex-row">
+                            <div>
+                                <label>Price *</label>
+                                <input type="number" min="0" name="price" id="price">
+                            </div>
+                            <div>
+                                <label>Disc (%)</label>
+                                <input type="number" min="0" name="discount" id="discount">
+                            </div>
+                        </div>
+                        <div class="flex-row">
+                            <div>
+                                <label>CGST (%) *</label>
+                                <input type="number" min="0" name="cgst" id="cgst">
+                            </div>
+                            <div>
+                                <label>SGST (%) *</label>
+                                <input type="number" min="0" name="sgst" id="sgst">
+                            </div>
+                        </div>
+
+                        <button type="submit">Save</button>
+                    </div>
+                </div>
+            </div>
+            <div class="inner-container__second">
+                <div class="table-wrapper usertable">
+                    <div class="user-inner__first">
+                        <h3>Users</h3>
+                        <div class="searchBar">
+                            <input type="text" placeholder="Search user" name="User" id="search_user">
+                            <i class="fas fa-search"></i>
+                        </div>
+                    </div>
+                    <div class="usertable__inner">
+                        <table>
+                            <thead>
+                                <th></th>
+                                <th>Username</th>
+                                <th>Password</th>
+                                <th>Role</th>
+                                <th>Created Time</th>
+                                <th></th>
+                            </thead>
+                            <tbody id="user-tbody">
+                                <tr>
+                                    <td colspan="5" style="text-align: center; font-weight: lighter;">No Data to display</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div id="user-pagination" class="pagination-container"></div>
+                </div>
+                <div class="table-wrapper producttable">
+                    <div class="product-inner__first">
+                        <h3>Products</h3>
+                        <div class="searchBar">
+                            <input type="text" placeholder="Search products by name or uniqueId" name="Product">
+                            <i class="fas fa-search"></i>
+                        </div>
+                    </div>
+                    <div class="producttable__inner">
+                        <table>
+                            <thead>
+                                <th></th>
+                                <th>Name</th>
+                                <th>Measurement</th>
+                                <th>Stock</th>
+                                <th>Price</th>
+                                <th>HS No</th>
+                                <th>CGST</th>
+                                <th>SGST</th>
+                                <th>Disc</th>
+                                <th>Created Time</th>
+                                <th></th>
+                            </thead>
+                            <tbody id="product_tbody">
+                                <tr rowspan="3">
+                                    <td colspan="9" style="text-align: center; font-weight: lighter;">No Data to display</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div id="product-pagination" class="pagination-container"></div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <script src="static/js/inventory.js"></script>
+</body>
+</html>
